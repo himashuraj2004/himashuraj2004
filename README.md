@@ -56,13 +56,16 @@ I'm a software developer interested in building backend applications and integra
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=himashuraj2004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=himashuraj2004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himashuraj2004&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=himashuraj2004&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=himashuraj2004&theme=tokyonight&hide_border=true"/>
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=himashuraj2004&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ## 🤝 Connect With Me
 
